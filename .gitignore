@@ -1,0 +1,35 @@
+# Vivado generated directories
+*.cache/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.hw/
+*.gen/
+*.str/
+
+# Vivado log and journal files
+*.log
+*.jou
+
+# Vivado backup files
+*.backup.*
+
+# Bitstream
+*.bit
+*.bin
+
+# Checkpoint files (large binaries)
+*.dcp
+
+# Webtalk
+*.wdf
+*.xml
+
+# Simulation artifacts
+*.wdb
+*.vcd
+*.pb
+
+# OS
+.DS_Store
+Thumbs.db
